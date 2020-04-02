@@ -1,1 +1,1 @@
-Welcome to the clicker-marcusbillman wiki!
+**Hello!** You're probably looking for the [changelog](https://github.com/NTIG-Umea/clicker-marcusbillman/wiki/Changelog). 😉
