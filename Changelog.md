@@ -21,7 +21,7 @@
     * Fixed a bug where all bonuses get removed when one expires
 * Styled the bonus buy button's inactive state
 * Animated changing of score with [Odometer](https://github.hubspot.com/odometer/docs/welcome/)
-    * Odometer is cool 😎
+    * Took a moment to appreciate Odometer's coolness 😎
     * Used a monospaced font in the score counter to stop the numbers from **shaking violently**
 * Styled some tiny bits
     * Set colours for `::selection`
