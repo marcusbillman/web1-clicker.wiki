@@ -11,3 +11,18 @@
 * Wrote markup
 * Styled the whole page for mobile
 * Styled the whole page for desktop using media queries
+
+### 9 April
+* Made the game actually functional
+    * Implemented Jens' JavaScript and customized it to work properly with my clicker
+    * Implemented the "points/second" counter
+    * Implemented the bonus counter
+    * Implemented pricing and payment for bonus
+    * Fixed a bug where all bonuses get removed when one expires
+* Styled the bonus buy button's inactive state
+* Animated changing of score with [Odometer](https://github.hubspot.com/odometer/docs/welcome/)
+    * Odometer is cool 😎
+    * Used a monospaced font in the score counter to stop the numbers from **shaking violently**
+* Styled some tiny bits
+    * Set colours for `::selection`
+    * Removed ugly focus outlines and Chrome's blue touch thingy
