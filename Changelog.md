@@ -27,3 +27,4 @@
 * Styled some tiny bits
     * Set colours for `::selection`
     * Removed ugly focus outlines and Chrome's blue touch thingy
+    * Fixed the width of the score display
