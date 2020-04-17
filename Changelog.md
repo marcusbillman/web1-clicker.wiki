@@ -28,3 +28,10 @@
     * Set colours for `::selection`
     * Removed ugly focus outlines and Chrome's blue touch thingy
     * Fixed the width of the score display
+
+### 17 April
+* Added some CSS transitions to the plus button and bonus buy button
+* Added a cool ripple animation when clicking the plus button
+    * I had already created the basic animation in a previous project, so I implemented that one
+    * Optimized it by removing the ripple elements when their animations finish
+    * Implemented a bigger, _ripplier_ ripple every 100 points
