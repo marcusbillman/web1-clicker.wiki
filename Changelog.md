@@ -35,3 +35,4 @@
     * I had already created the basic animation in a previous project, so I implemented that one
     * Optimized it by removing the ripple elements when their animations finish
     * Implemented a bigger, _ripplier_ ripple every 100 points
+* Added a quirky wiggle animation to the shopping cart icon when a bonus is purchased
