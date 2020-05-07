@@ -37,3 +37,12 @@
     * Implemented a bigger, _ripplier_ ripple every 100 points
 * Added a quirky wiggle animation to the shopping cart icon when a bonus is purchased
 * Added a GitHub Pages link to the readme
+
+### 7 May
+* Named the bonus Afterglow and added another one called Radiance
+* Buffed Afterglow and made it infinite
+* Created a system (JSON array) for storing all bonuses
+    * Implemented creating HTML elements for every bonus
+    * Made bonus buy buttons read pricing from array
+    * Made the bonus counters work again
+* Removed bonus durations from the code since all bonuses are supposed to be infinite
