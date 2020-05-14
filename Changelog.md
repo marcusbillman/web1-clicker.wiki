@@ -46,3 +46,14 @@
     * Made bonus buy buttons read pricing from array
     * Made the bonus counters work again
 * Removed bonus durations from the code since all bonuses are supposed to be infinite
+
+### 14 May
+* Made the bonuses actually kind of useable
+    * Implemented changing of bonuses' attributes programmatically
+    * Bonus prices now increase after each purchase
+    * Implemented unlockable bonuses
+* Score now displays in the tab title
+* Score per second now displays a rounded number, instead of `7.0000000001 points/s`
+* Delta timed the game loop
+* Refactored the `update()` function
+* **And most important of all:** fixed the wiggle animation on the shopping cart icon only playing once
