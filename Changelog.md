@@ -59,10 +59,10 @@
 * **And most important of all:** fixed the wiggle animation on the shopping cart icon only playing once
 
 ### 19 May
-* Added the bonus Luminosity, giving one extra neon per click
+* Added the Luminosity bonus, giving one extra neon per click
 * Made the rest of the clicker support those higher-value clicks
 * Made the big button display the current click value
-* Oh right, points are called _neon_ now 😮
+* Oh right, points are called _neon_ now — how fitting 💡
 * Revamped bonus unlock conditions so that a bonus can require any other bonus for unlocking
 * Removed a redundant `zoom` CSS property that was left in by the creators of Odometer, and which was causing annoying console warnings on every page load
 * Added some slick sound effects that I created in FL Studio
