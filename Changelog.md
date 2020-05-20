@@ -67,3 +67,8 @@
 * Removed a redundant `zoom` CSS property that was left in by the creators of Odometer, and which was causing annoying console warnings on every page load
 * Added some slick sound effects that I created in FL Studio
 * Made locked bonuses display their unlock condition so that you actually know how to progress in the game
+
+### 20 May
+* Apparently yesterday I entered broken file paths to the audio files, so I fixed those
+* Renamed some elements and variables
+* Refactored some JavaScript to make the code slightly shorter
