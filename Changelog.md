@@ -72,3 +72,7 @@
 * Apparently yesterday I entered broken file paths to the audio files, so I fixed those
 * Renamed some elements and variables
 * Refactored some JavaScript to make the code slightly shorter
+
+## 28 May
+* Ran the site through validators and [WAVE](https://wave.webaim.org/)
+* Added headings for accessibility
