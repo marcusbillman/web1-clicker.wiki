@@ -76,3 +76,4 @@
 ## 28 May
 * Ran the site through validators and [WAVE](https://wave.webaim.org/)
 * Added headings for accessibility
+* Wrote a post mortem concluding the project
